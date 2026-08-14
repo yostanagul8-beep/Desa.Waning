@@ -1,0 +1,290 @@
+--- ### 2. File Gaya Desain (`style.css`) ```css
+
+/* Pengaturan Global */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    color: #2c3e50;
+    line-height: 1.6;
+    background-color: #fcfcfc;
+}
+
+.container {
+    width: 85%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Navigasi */
+header {
+    background: #004d40;
+    color: #fff;
+    padding: 1.2rem 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.6rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    padding: 0.5rem 1.2rem;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+nav ul li a:hover {
+    background: #00796b;
+    border-radius: 4px;
+}
+
+/* Hero Section / Homepage */
+.hero {
+    background: linear-gradient(rgba(0, 77, 64, 0.8), rgba(0, 38, 32, 0.85)),
+        url('https://unsplash.com') no-repeat center center/cover;
+    height: 90vh;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding-top: 80px;
+}
+
+.hero-content {
+    max-width: 800px;
+    padding: 0 1rem;
+}
+
+.hero-content h1 {
+    font-size: 3.2rem;
+    margin-bottom: 1.5rem;
+    font-weight: 700;
+}
+
+.hero-content p {
+    font-size: 1.3rem;
+    margin-bottom: 2.5rem;
+    opacity: 0.9;
+}
+
+/* Tombol Akses */
+.cta-buttons {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.btn {
+    background: #ffb300;
+    color: #111;
+    padding: 0.8rem 2.2rem;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+    transition: 0.3s;
+    display: inline-block;
+}
+
+.btn:hover {
+    background: #ffa000;
+}
+
+.btn-secondary {
+    background: transparent;
+    color: #fff;
+    border: 2px solid #fff;
+}
+
+.btn-secondary:hover {
+    background: #fff;
+    color: #004d40;
+}
+
+.btn-sm {
+    display: inline-block;
+    background: #004d40;
+    color: #fff;
+    padding: 0.6rem 1.2rem;
+    text-decoration: none;
+    border-radius: 4px;
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.btn-sm:hover {
+    background: #00796b;
+}
+
+/* Layout Umum & Komponen Halaman */
+.section {
+    padding: 5rem 0;
+}
+
+.section h2 {
+    text-align: center;
+    font-size: 2.2rem;
+    margin-bottom: 3rem;
+    color: #004d40;
+}
+
+.sub-title {
+    margin: 3rem 0 1.5rem;
+    text-align: center;
+    color: #004d40;
+}
+
+.bg-light {
+    background: #f4f7f6;
+}
+
+.bg-dark {
+    background: #1a252f;
+}
+
+.text-white {
+    color: #fff;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.text-muted {
+    color: #7f8c8d;
+    font-size: 0.9rem;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.card {
+    background: #fff;
+    padding: 2.2rem;
+    border-radius: 6px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+    border: 1px solid #eef2f5;
+}
+
+.service-card {
+    border-top: 4px solid #004d40;
+}
+
+.avatar {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+/* Logos Klien Grid */
+.logos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.logo-item {
+    background: #fff;
+    padding: 1.5rem;
+    text-align: center;
+    font-weight: bold;
+    color: #7f8c8d;
+    border: 1px dashed #cbd5e1;
+    border-radius: 4px;
+}
+
+.testimonial {
+    font-style: italic;
+    border-left: 4px solid #ffb300;
+}
+
+.testimonial h5 {
+    font-style: normal;
+    margin-top: 1rem;
+    color: #004d40;
+}
+
+/* Formulir Kontak */
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 0.8rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+/* Komponen Peta */
+.map-placeholder {
+    background: #34495e;
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #95a5a6;
+    border-radius: 6px;
+}
+
+/* Footer */
+footer {
+    background: #0f172a;
+    color: #94a3b8;
+    text-align: center;
+    padding: 2rem 0;
+}
+
+/* Desain Responsif Ponsel */
+@media(max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav ul li a {
+        padding: 0.4rem 0.8rem;
+        font-size: 0.9rem;
+    }
+
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+
+    .cta-buttons {
+        flex-direction: column;
+    }
+}
